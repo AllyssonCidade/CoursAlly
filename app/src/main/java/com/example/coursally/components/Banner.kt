@@ -32,7 +32,7 @@ fun Banner() {
         modifier = Modifier
             .fillMaxWidth()
             .padding(top = 24.dp, start = 16.dp, end = 16.dp)
-            .height(250.dp)
+            .height(220.dp)
     ) {
         val (img, text, promoTex, button) = createRefs()
 
@@ -80,9 +80,9 @@ fun Banner() {
             fontWeight = FontWeight.SemiBold,
             color = if (isClicked) Color.White else Color(0xFF400075),
             modifier = Modifier
-                .padding(start = 24.dp, end = 16.dp)
+                .padding(start = 24.dp, end = 16.dp, bottom = 16.dp)
                 .constrainAs(button) {
-                    top.linkTo(promoTex.bottom)
+//                    top.linkTo(promoTex.bottom)
                     bottom.linkTo(parent.bottom)
                 }
                 .background(
